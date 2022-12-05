@@ -1,0 +1,1 @@
+This is a web-page which introduces user to the basics of color theory, or more precisely, how colors affects our body, and how color is used in brand logos. Work was done by three students (Andrey Kuzmin, Ariana Jõgi and Alina Gudkova) each of whom worked on their respective part of the project. It is recommended to start from the main.html file, as it is the homepage.
